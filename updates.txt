@@ -1,7 +1,8 @@
 manas rikhari:
 homepage.html
 homepage.css
-
+cultural.html
+society.css
 
 
 

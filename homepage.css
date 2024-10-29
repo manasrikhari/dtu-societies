@@ -16,6 +16,11 @@
     height: 100%;
     width: 100%;
   }
+  .navbar {
+    /* background-image: url(/Images/dtu-banner.jpg); */
+    /* height: 100px; */
+    /* opacity: 0.1; */
+  }
   .navdiv1 {
     display: flex;
     background-color: rgb(255, 221, 71);
@@ -26,12 +31,19 @@
     border-top: 2px solid black;
     /* border-left: 2px solid black; */
     /* border-right: 2px solid black; */
+    opacity: 1;
+    
+  }
+  .navdiv1 #dtu {
+    /* color: rgb(14, 109, 14); */
   }
   .navdiv1 .mainHeading {
     font-size: 30px;
     font-weight: bolder;
     padding-left: 50px;
+    /* color: rgb(10, 111, 10); */
   }
+
   .navdiv1 .logo img {  /* give padding to logo */
     width: 70px;
     padding-top: 4px;
@@ -59,7 +71,7 @@
     color: black;
   }
   .navdiv2 li a:hover {
-     background-color: rgb(255, 208, 0); /* added color change on hover */
+    background-color: rgba(255, 249, 222, 0.636); /* added color change on hover */
   }
   /* .navdiv2 li a:hover{
     transform: scale(2);

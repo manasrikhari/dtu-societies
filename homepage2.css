@@ -1,0 +1,68 @@
+@font-face {
+    font-family: ☞Gilroy-SemiBold;
+    src: url(./Fonts/Gilroy-Medium.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "☞Gilroy-SemiBold", "Gill Sans", "Gill Sans MT", "Calibri", "Trebuchet MS", sans-serif;
+}
+.navbar {
+    display: flex;
+    position: fixed;
+    width: 98%;
+    justify-content: space-between;
+    background: #FFD1DC;
+    border: 2px solid black;
+    border-radius: 50px;
+    margin: 5px 8px ;
+}
+.head1 {
+    padding: 6.5px 25px;
+    display: flex;
+    /* font-size: 15px; */
+}
+#dtuLogo {
+    width: 30px;
+    padding-right: 10px;
+}
+ul {
+    list-style: none;
+    /* background: #FFF7D1; */
+}
+ul li {
+    display: inline-block;
+    position: relative;
+}
+ul li a {
+    display: block;
+    padding: 10px 25px;
+    color: #010101;
+    text-decoration: none;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+}
+ul li ul.dropdown {
+    width: 100%;
+    background: #FFD1DC;
+    position: absolute;
+    z-index: 999;
+    display: none;
+}
+ul li ul.dropdown li {
+    display: block;
+}
+ul li a:hover {
+    background: #FF9EB4;
+    border-radius: 30px;
+}
+ul li:hover ul.dropdown {
+    display: block;
+}
+ul li ul {
+    border: 2px solid black;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+}

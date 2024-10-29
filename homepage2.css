@@ -8,6 +8,12 @@
     padding: 0;
     font-family: "☞Gilroy-SemiBold", "Gill Sans", "Gill Sans MT", "Calibri", "Trebuchet MS", sans-serif;
 }
+
+html,
+body {
+    background: #FFF5F7;
+}
+
 .navbar {
     display: flex;
     position: fixed;
@@ -16,25 +22,30 @@
     background: #FFD1DC;
     border: 2px solid black;
     border-radius: 50px;
-    margin: 5px 8px ;
+    margin: 5px 8px;
 }
+
 .head1 {
     padding: 6.5px 25px;
     display: flex;
     /* font-size: 15px; */
 }
+
 #dtuLogo {
     width: 30px;
     padding-right: 10px;
 }
+
 ul {
     list-style: none;
     /* background: #FFF7D1; */
 }
+
 ul li {
     display: inline-block;
     position: relative;
 }
+
 ul li a {
     display: block;
     padding: 10px 25px;
@@ -44,6 +55,7 @@ ul li a {
     font-size: 18px;
     font-weight: 600;
 }
+
 ul li ul.dropdown {
     width: 100%;
     background: #FFD1DC;
@@ -51,18 +63,69 @@ ul li ul.dropdown {
     z-index: 999;
     display: none;
 }
+
 ul li ul.dropdown li {
     display: block;
 }
+
 ul li a:hover {
     background: #FF9EB4;
     border-radius: 30px;
 }
+
 ul li:hover ul.dropdown {
     display: block;
 }
+
 ul li ul {
     border: 2px solid black;
     border-top-right-radius: 10px;
     border-bottom-left-radius: 10px;
+}
+/* .main #spacing { this was a try to add space from top but failed
+    width: 1003.520;
+    height: 41.867;
+    margin: 5px 8px;
+} */
+
+/* chatgpt code enters */
+details {
+    border: 1px solid #E5E5E5;
+    /* Pale gray for border */
+    border-radius: 5px;
+    margin: 10px 5px;
+    padding: 10px;
+    /* max-width: 500px; */
+    background-color: #FFD1DC;
+    /* Base Peachy Pink */
+}
+
+/* Accordion Summary */
+summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #010101;
+}
+
+details:hover {
+    background: #FF9EB4;
+    color: #7e7e7e;
+    /* Slightly darker gray on hover */
+}
+
+/* Accordion Open State Styling */
+details[open] {
+    background-color: #FFE3E8;
+    /* Light Coral for open state */
+}
+
+
+/* Content Styling Inside Accordion */
+details p {
+    margin-top: 8px;
+    padding: 8px;
+    background: #FFF5F7;
+    /* Light blush for content background */
+    border-radius: 4px;
+    color: #010101;
 }

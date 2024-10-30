@@ -23,7 +23,7 @@
   }
   .navdiv1 {
     display: flex;
-    background-color: rgb(255, 221, 71);
+    background-color: rgb(97, 184, 199);
     justify-content: space-between;
     align-items: center;
     padding-left: 15px;
@@ -63,7 +63,7 @@
   .navdiv2 ul {
     font-size: 25px;
     display: flex;
-    background-color: rgb(255, 221, 71);
+    background-color: rgb(97, 184, 199);
     justify-content: space-around;
   }
   .navdiv2 li a {

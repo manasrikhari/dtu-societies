@@ -15,7 +15,7 @@ body, html{
     width: 100%;
 }
 #main{
-    height: 500%;
+    height: 1400%;
     width: 100%;
     background-color: rgb(9, 2, 49);
     background-image: url(https://cdn.leonardo.ai/users/b46a0e5a-d01f-4744-b0fa-a3bf8188fc90/generations/759920da-e333-41d9-a762-090896e3b0ca/Leonardo_Phoenix_A_futuristic_background_image_for_a_website_f_1.jpg);
@@ -24,9 +24,10 @@ body, html{
 }
 #nav{
     background-color: rgb(9, 2, 49);
-    position: fixed;
+    position: sticky;
+    top: 0px;
     width: 100%;
-    height: 12%;
+    height: 80px;
     display:flex;
     align-items: center;
     justify-content: space-around;
@@ -50,12 +51,10 @@ body, html{
 }
 #grid{
     display: grid;
-    height: 70%;
-    width: 70%;
+    height: 70vh;
+    width: 70vw;
     grid-template-columns: 25% 25% 25% 25%;
-    position: absolute;
-    top: 25%;
-    left: 5%;
+    margin: 5% 0% 0% 5%;
 }
 .item{
 height:40%;
@@ -71,6 +70,42 @@ transition: transform 0.1s, box-shadow 0.1s; /* Smooth transition for effect */
     transform: scale(0.95); /* Slightly scales down */
     box-shadow: 0 0 5px aqua; /* Adds a shadow effect */
 }
-#SRDTU{
-  color:white
+#trial{
+    color: white;
+}
+.descriptions{
+    background-color: rgb(9, 2, 49);
+    border-radius: 50px;
+    border: 2px solid aqua;
+    height: 400px;
+    margin-right: 25%;
+    margin-left: 3%;
+    margin-bottom: 1%;
+    color: aqua;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:space-evenly;
+
+}
+.heading{
+    height: 60px;
+    width: 90%;
+    border-bottom: 1px solid aqua;
+    color: aqua;
+    font-size: 42px;
+}
+.data{
+    width: 90%;
+    border-bottom: 1px solid aqua;
+    color: aqua;
+    font-size: 22px;
+
+}
+.links{
+    height: 45px;
+    width: 90%;
+    color: aqua;
+    font-size: 35px;
+
 }

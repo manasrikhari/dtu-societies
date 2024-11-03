@@ -1,0 +1,105 @@
+@font-face {
+    font-family: ☞Gilroy-SemiBold;
+    src: url(./Fonts/Gilroy-Medium.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "☞Gilroy-SemiBold", "Gill Sans", "Gill Sans MT", "Calibri", "Trebuchet MS", sans-serif;
+    list-style: none;
+}
+
+body {
+    background: #000;
+    /* overflow: hidden; */
+    color: white;
+}
+
+nav {
+    color: rgb(103, 163, 242);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px;
+}
+
+nav i {
+    color: rgb(103, 163, 242);
+}
+
+nav ul {
+    list-style: none;
+    /* background: #FFF7D1; */
+}
+
+nav ul li {
+    display: inline-block;
+    position: relative;
+}
+
+nav ul li a {
+    display: block;
+    padding: 10px 25px;
+    color: rgb(103, 163, 242);
+    text-decoration: none;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    width: 150px;
+}
+
+nav ul li ul.dropdown {
+    width: 100%;
+    background: #232323;
+    position: absolute;
+    z-index: 999;
+    display: none;
+}
+
+nav ul li ul.dropdown li {
+    display: block;
+}
+
+nav ul li a:hover {
+    background: #424242;
+    /* border-radius: 30px; */
+}
+
+ul li:hover ul.dropdown {
+    display: block;
+}
+
+nav ul li ul {
+    border: 1px solid black;
+    /* border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px; */
+}
+
+.sec2_items {
+    cursor: pointer;
+    /* Adds a pointer cursor for a clickable feel */
+}
+
+
+
+
+
+footer {
+    background-color: #111111;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    bottom: 0;
+    width: 100%;
+    z-index: 1;
+    /* Makes sure it’s on top of the background video */
+    font-size: 16px;
+
+
+}
+
+footer a {
+    color: rgb(151, 196, 255);
+}

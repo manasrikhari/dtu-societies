@@ -41,22 +41,21 @@ nav {
     padding: 20px;
 }
 
-/* .sec1 h2 {Ensures the heading has no extra margin */
-/* } */
-i {
+nav i {
     color: rgb(103, 163, 242);
 }
-ul {
+
+nav ul {
     list-style: none;
     /* background: #FFF7D1; */
 }
 
-ul li {
+nav ul li {
     display: inline-block;
     position: relative;
 }
 
-ul li a {
+nav ul li a {
     display: block;
     padding: 10px 25px;
     color: rgb(103, 163, 242);
@@ -67,7 +66,7 @@ ul li a {
     width: 150px;
 }
 
-ul li ul.dropdown {
+nav ul li ul.dropdown {
     width: 100%;
     background: #232323;
     position: absolute;
@@ -75,26 +74,26 @@ ul li ul.dropdown {
     display: none;
 }
 
-ul li ul.dropdown li {
+nav ul li ul.dropdown li {
     display: block;
 }
 
-ul li a:hover {
+nav ul li a:hover {
     background: #424242;
     /* border-radius: 30px; */
 }
 
-ul li:hover ul.dropdown {
+nav ul li:hover ul.dropdown {
     display: block;
 }
 
-ul li ul {
-    border: 2px solid black;
+nav ul li ul {
+    border: 1px solid black;
     /* border-top-right-radius: 10px;
     border-bottom-left-radius: 10px; */
 }
 
-.sec2_items{
+.sec2_items {
     cursor: pointer;
     /* Adds a pointer cursor for a clickable feel */
 }
@@ -131,11 +130,10 @@ footer {
     width: 100%;
     z-index: 1;
     /* Makes sure it’s on top of the background video */
-    font-size: 14px;
+    font-size: 16px;
     opacity: 0.9;
-
-
 }
-footer a{
+
+footer a {
     color: rgb(151, 196, 255);
 }

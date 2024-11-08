@@ -23,7 +23,7 @@ body, html{
     background-size: contain;
 }
 #nav{
-    background-color: rgb(9, 2, 49);
+        background-color: rgb(9, 2, 49);
     position: sticky;
     top: 0px;
     width: 100%;
@@ -70,13 +70,17 @@ transition: transform 0.1s, box-shadow 0.1s; /* Smooth transition for effect */
     transform: scale(0.95); /* Slightly scales down */
     box-shadow: 0 0 5px aqua; /* Adds a shadow effect */
 }
+.item:hover {
+    transform: scale(1.05); /* Slightly scales up */
+    box-shadow: 0 0 10px aqua; /* Adds a shadow effect */
+  }
 #trial{
     color: white;
 }
 .descriptions{
-    background-color: rgb(9, 2, 49);
+    /* background-color: rgb(9, 2, 49); */
     border-radius: 50px;
-    border: 2px solid aqua;
+    /* border: 2px solid aqua; */
     height: 400px;
     margin-right: 25%;
     margin-left: 3%;
@@ -108,4 +112,7 @@ transition: transform 0.1s, box-shadow 0.1s; /* Smooth transition for effect */
     color: aqua;
     font-size: 35px;
 
+}
+#SRDTU{
+    scroll-margin-top: 15vh;
 }

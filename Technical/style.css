@@ -51,7 +51,7 @@ body, html{
 }
 #grid{
     display: grid;
-    height: 70vh;
+    height: 80vh;
     width: 70vw;
     grid-template-columns: 25% 25% 25% 25%;
     margin: 5% 0% 0% 5%;
@@ -77,42 +77,49 @@ transition: transform 0.1s, box-shadow 0.1s; /* Smooth transition for effect */
 #trial{
     color: white;
 }
+.container{
+    margin-top: 1vh;
+    display: flex;
+    flex-direction: column;
+    max-width: 70%;
+}
 .descriptions{
-    /* background-color: rgb(9, 2, 49); */
+    /* background-color: rgba(193, 187, 226, 0.447); */
     border-radius: 50px;
+    overflow: auto;
+    padding: 1em;
     /* border: 2px solid aqua; */
-    height: 400px;
-    margin-right: 25%;
     margin-left: 3%;
     margin-bottom: 1%;
     color: aqua;
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content:space-evenly;
-
+    align-items:flex-start;
+    /* scroll-margin-top: 100px; */
+    padding-top: 100px;
 }
 .heading{
-    height: 60px;
-    width: 90%;
-    border-bottom: 1px solid aqua;
     color: aqua;
     font-size: 42px;
 }
 .data{
-    width: 90%;
+    padding-top: 1em;
+    padding-bottom: 1em;
+    border-top: 1px solid aqua;
     border-bottom: 1px solid aqua;
     color: aqua;
     font-size: 22px;
-
 }
 .links{
-    height: 45px;
-    width: 90%;
     color: aqua;
     font-size: 35px;
 
 }
-#SRDTU{
-    scroll-margin-top: 15vh;
+
+/* #SRDTU{
+    scroll-margin-top: vh;
 }
+ */
+ /* #AIMS{
+    scroll-margin-top: 20px;
+ } */

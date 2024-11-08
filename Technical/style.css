@@ -18,7 +18,7 @@ body, html{
     height: 1400%;
     width: 100%;
     background-color: rgb(9, 2, 49);
-    background-image: url(https://cdn.leonardo.ai/users/b46a0e5a-d01f-4744-b0fa-a3bf8188fc90/generations/759920da-e333-41d9-a762-090896e3b0ca/Leonardo_Phoenix_A_futuristic_background_image_for_a_website_f_1.jpg);
+    background-image: url(/dtu-societies/Images/tech_bgimage.jpg);
     background-repeat: repeat-y;
     background-size: contain;
 }
@@ -115,6 +115,7 @@ transition: transform 0.1s, box-shadow 0.1s; /* Smooth transition for effect */
     font-size: 35px;
 
 }
+
 
 /* #SRDTU{
     scroll-margin-top: vh;

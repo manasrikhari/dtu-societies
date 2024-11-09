@@ -15,14 +15,12 @@ body, html{
     width: 100%;
 }
 #main{
-    height: 1400%;
-    width: 100%;
-    background-color: rgb(9, 2, 49);
-    background-image: url(/dtu-societies/Images/tech_bgimage.jpg);
-    background-repeat: repeat-y;
-    background-size: contain;
+    background-image: url(/Images/tech_bgimage.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
 }
-#nav{
+/* #nav{
         background-color: rgb(9, 2, 49);
     position: sticky;
     top: 0px;
@@ -32,7 +30,7 @@ body, html{
     align-items: center;
     justify-content: space-around;
     color:aqua;
-    z-index: 9999; /*NEW !*/
+    z-index: 9999;
 }
 #techSocieties{
     padding-left: 8%;
@@ -48,7 +46,79 @@ body, html{
     padding-right: 10%;
     font-size: 20px;
     font-weight: 350;
+    cursor: pointer;
+} */
+nav {
+    color: aqua;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgb(9, 2, 49);
+    position: sticky;
+    width: 100%;
+    height: 80px;
+    top: 0px;
+
+
 }
+
+nav i {
+    color: aqua;
+}
+
+nav ul {
+    list-style: none;
+    /* background: #FFF7D1; */
+}
+
+nav ul li {
+    display: inline-block;
+    position: relative;
+}
+
+nav ul li a {
+    display: block;
+    padding: 10px 25px;
+    color: aqua;
+    text-decoration: none;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    width: 150px;
+}
+
+nav ul li ul.dropdown {
+    width: 100%;
+    background: #232323;
+    position: absolute;
+    z-index: 999;
+    display: none;
+}
+
+nav ul li ul.dropdown li {
+    display: block;
+}
+
+nav ul li a:hover {
+    background: #424242;
+    /* border-radius: 30px; */
+}
+
+nav ul li:hover ul.dropdown {
+    display: block;
+}
+
+nav ul li ul {
+    border: 1px solid black;
+    /* border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px; */
+}
+
+.sec2_items {
+    cursor: pointer;
+    /* Adds a pointer cursor for a clickable feel */
+}
+
 #grid{
     display: grid;
     height: 80vh;
@@ -114,6 +184,9 @@ transition: transform 0.1s, box-shadow 0.1s; /* Smooth transition for effect */
     color: aqua;
     font-size: 35px;
 
+}
+.links i{
+    cursor: pointer;
 }
 
 

@@ -188,7 +188,23 @@ transition: transform 0.1s, box-shadow 0.1s; /* Smooth transition for effect */
 .links i{
     cursor: pointer;
 }
-
+.footer{
+    background-color: rgb(9, 2, 49);
+    color: aqua;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 1;
+    font-size: 16px;
+    height: 2em;
+    /* border-bottom: 1px solid aqua; */
+    align-items: center;
+    padding-top: 0.2em;
+}
+.footer a{
+    color: white;
+}
 
 /* #SRDTU{
     scroll-margin-top: vh;

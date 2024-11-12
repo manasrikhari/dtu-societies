@@ -1,0 +1,217 @@
+@font-face {
+    font-family: ☞Gilroy-SemiBold;
+    src: url(/Fonts/Gilroy-Medium.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "☞Gilroy-SemiBold", "Gill Sans", "Gill Sans MT", "Calibri", "Trebuchet MS", sans-serif;
+    list-style: none;
+}
+body, html{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    background-image: url(/Images/tech_bgimage.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* #nav{
+        background-color: rgb(9, 2, 49);
+    position: sticky;
+    top: 0px;
+    width: 100%;
+    height: 80px;
+    display:flex;
+    align-items: center;
+    justify-content: space-around;
+    color:aqua;
+    z-index: 9999;
+}
+#techSocieties{
+    padding-left: 8%;
+}
+#techSocieties h1{
+    font-weight: 500;
+}
+#types{
+    display:flex;
+    margin-right: 20%;
+}
+#types h2{
+    padding-right: 10%;
+    font-size: 20px;
+    font-weight: 350;
+    cursor: pointer;
+} */
+nav {
+    color: aqua;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgb(9, 2, 49);
+    position: sticky;
+    width: 100%;
+    height: 80px;
+    top: 0px;
+    z-index: 999;
+
+
+}
+
+nav i {
+    color: aqua;
+}
+
+nav ul {
+    list-style: none;
+    /* background: #FFF7D1; */
+}
+
+nav ul li {
+    display: inline-block;
+    position: relative;
+}
+
+nav ul li a {
+    display: block;
+    padding: 10px 25px;
+    color: aqua;
+    text-decoration: none;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    width: 150px;
+}
+
+nav ul li ul.dropdown {
+    width: 100%;
+    background: #232323;
+    position: absolute;
+    z-index: 999;
+    display: none;
+}
+
+nav ul li ul.dropdown li {
+    display: block;
+}
+
+nav ul li a:hover {
+    background: #424242;
+    /* border-radius: 30px; */
+}
+
+nav ul li:hover ul.dropdown {
+    display: block;
+}
+
+nav ul li ul {
+    border: 1px solid black;
+    /* border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px; */
+}
+
+.sec2_items {
+    cursor: pointer;
+    /* Adds a pointer cursor for a clickable feel */
+}
+
+#grid{
+    display: grid;
+    height: 80vh;
+    width: 70vw;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: 25% 25% 25% 25%;
+    margin: 5% 0% 0% 5%;
+}
+.item{
+height:40%;
+width: 80%;
+font-size: 20px;
+color: aqua;
+background-color: rgb(9, 2, 49);
+border: 1px solid aqua;
+transition: transform 0.1s, box-shadow 0.1s; /* Smooth transition for effect */
+}
+/*this whole is written for button effect, including the above transition line*/
+.item:active {
+    transform: scale(0.95); /* Slightly scales down */
+    box-shadow: 0 0 5px aqua; /* Adds a shadow effect */
+}
+.item:hover {
+    transform: scale(1.05); /* Slightly scales up */
+    box-shadow: 0 0 10px aqua; /* Adds a shadow effect */
+  }
+#trial{
+    color: white;
+}
+.container{
+    margin-top: 1vh;
+    display: flex;
+    flex-direction: column;
+    max-width: 70%;
+}
+.descriptions{
+    /* background-color: rgba(193, 187, 226, 0.447); */
+    border-radius: 50px;
+    overflow: auto;
+    padding: 1em;
+    /* border: 2px solid aqua; */
+    margin-left: 3%;
+    margin-bottom: 1%;
+    color: aqua;
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    /* scroll-margin-top: 100px; */
+    padding-top: 100px;
+}
+.heading{
+    color: aqua;
+    font-size: 42px;
+}
+.data{
+    padding-top: 1em;
+    padding-bottom: 1em;
+    border-top: 1px solid aqua;
+    border-bottom: 1px solid aqua;
+    color: aqua;
+    font-size: 22px;
+}
+.links{
+    color: aqua;
+    font-size: 35px;
+
+}
+.links i{
+    cursor: pointer;
+}
+footer {
+    background-color: rgb(9, 2, 49);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    bottom: 0;
+    width: 100%;
+    z-index: 1;
+    /* Makes sure it’s on top of the background video */
+    font-size: 16px;
+
+
+}
+
+footer a {
+    color: aqua;
+}
+
+/* #SRDTU{
+    scroll-margin-top: vh;
+}
+ */
+ /* #AIMS{
+    scroll-margin-top: 20px;
+ } */

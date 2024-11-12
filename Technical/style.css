@@ -129,6 +129,7 @@ nav ul li ul {
     height: 80vh;
     width: 70vw;
     grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: 25% 25% 25% 25%;
     margin: 5% 0% 0% 5%;
 }
 

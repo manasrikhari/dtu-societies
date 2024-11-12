@@ -189,22 +189,22 @@ transition: transform 0.1s, box-shadow 0.1s; /* Smooth transition for effect */
 .links i{
     cursor: pointer;
 }
-.footer{
+footer {
     background-color: rgb(9, 2, 49);
-    color: aqua;
+    color: white;
     text-align: center;
-    position: fixed;
+    padding: 20px;
     bottom: 0;
     width: 100%;
     z-index: 1;
+    /* Makes sure it’s on top of the background video */
     font-size: 16px;
-    height: 2em;
-    /* border-bottom: 1px solid aqua; */
-    align-items: center;
-    padding-top: 0.2em;
+
+
 }
-.footer a{
-    color: white;
+
+footer a {
+    color: aqua;
 }
 
 /* #SRDTU{

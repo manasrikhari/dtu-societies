@@ -1,0 +1,179 @@
+@font-face {
+    font-family: ☞Gilroy-SemiBold;
+    src: url(./Fonts/Gilroy-Medium.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "☞Gilroy-SemiBold";
+
+}
+html, body{
+    height: 135%;
+    width: 100%;
+    /*background-color: rgb(237, 232, 208);*/
+}
+#main{
+    height: 135%;
+    width: 100%;
+    overflow: hidden;
+    background-image: url(Images/Council2.png);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+nav {
+    color: rgb(237, 232, 208);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #A68563;/*#A68563*/
+    position: sticky;
+    width: 100%;
+    height: 80px;
+    top: 0px;
+    z-index: 999;
+}
+
+nav i {
+    color: rgb(237, 232, 208);
+}
+
+nav ul {
+    list-style: none;
+    /* background: #FFF7D1; */
+}
+
+nav ul li {
+    display: inline-block;
+    position: relative;
+}
+
+nav ul li a {
+    display: block;
+    padding: 10px 25px;
+    color: rgb(237, 232, 208);
+    text-decoration: none;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    width: 150px;
+}
+
+nav ul li ul.dropdown {
+    width: 100%;
+    background: #A68563;
+    position: absolute;
+    z-index: 999;
+    display: none;
+}
+
+nav ul li ul.dropdown li {
+    display: block;
+}
+
+nav ul li a:hover {
+    background: #ba9979;
+    /* border-radius: 30px; */
+}
+
+nav ul li:hover ul.dropdown {
+    display: block;
+}
+
+nav ul li ul {
+    border: 1px solid #544233;
+    /* border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px; */
+}
+
+.sec2_items {
+    cursor: pointer;
+    /* Adds a pointer cursor for a clickable feel */
+}
+#mid{
+    display: grid;
+    height: 80vh;
+    width: 70vw;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: 25% 25% 25% 25%;
+    margin: 5% 0% 0% 5%;
+}
+.item{
+    height: 40%;
+    width: 80%;
+    border-radius: 40px;
+    color: rgb(237, 232, 208);
+    background-color: #7D572E;
+    border-color: 1px black;
+    cursor: pointer;
+    transition: transform 0.1s, box-shadow 0.1s;
+    font-size: 20px;
+    /*transition: transform 0.1s, box-shadow 0.1s;*/
+}
+/*#7D572E*/
+.item:active{
+    transform: scale(0.95);
+    box-shadow: 0 0 5px #000000;
+}
+.item:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 10px #000000;
+}
+.descriptions {
+    /* background-color: rgba(193, 187, 226, 0.447); */
+    border-radius: 50px;
+    overflow: auto;
+    /* border: 2px solid aqua; */
+    /*margin-left: 3%;
+    margin-bottom: 1%;*/
+    color: #3E424B;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    /* scroll-margin-top: 100px; */
+    /*padding-top: 100px;*/
+    position: absolute;
+    top: 10%;
+}
+
+.head {
+    color: #3E424B;
+    font-size: 42px;
+}
+
+.data {
+    padding-top: 1em;
+    padding-bottom: 1em;
+    border-top: 1px solid #3E424B;
+    border-bottom: 1px solid #3E424B;
+    color: #3E424B;
+    font-size: 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.links i {
+    font-size: 35px;
+    color: #3E424B;
+    cursor: pointer;
+}
+footer {
+    background-color: #A68563;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    bottom: 0;
+    width: 100%;
+    z-index: 1;
+    /* Makes sure it’s on top of the background video */
+    font-size: 16px;
+
+
+}
+
+footer a {
+    color: #3E424B;
+}
+

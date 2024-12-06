@@ -121,6 +121,9 @@ nav ul li ul {
     transform: scale(1.05);
     box-shadow: 0 0 10px #000000;
 }
+.container{
+    width: 75%;
+}
 .descriptions {
     /* background-color: rgba(193, 187, 226, 0.447); */
     border-radius: 50px;
